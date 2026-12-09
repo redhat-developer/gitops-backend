@@ -2,6 +2,8 @@ module github.com/redhat-developer/gitops-backend
 
 go 1.26.3
 
+toolchain go1.26.11
+
 require (
 	github.com/argoproj/argo-cd/v3 v3.3.15
 	github.com/go-git/go-git/v5 v5.19.2
